@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+service-account.json
+# Virtual Environment
+venv/
+env/
+.env/
+.venv/
+.claude
+.gemini/
+.planning/
+.opencode/
+.md*
+*.md
+cavemen_compress_nlp.py
+pjsip.conf
+pjsip_copy.conf
+seed_burger_menu.py
+seed_cheezious_menu.py
+seed_demo_orders.py
+db copy.sqlite3
+sara_prompt.txt
+sara_compressed.txt
+# Environment Variables
+.env
+.env.local
+.env.production
+*.env
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static_root/
+
+# Migrations (optional — most teams keep these)
+# */migrations/
+
+# Google Credentials
+credentials.json
+service_account.json
+appointment/services/credentials.json
+*.json.key
+test_live_api_tokens.py
+test_ssl.py
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+coverage.xml
+
+# Deployment
+*.pid
+*.sock
+gunicorn.conf.py
+Procfile.local
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Node (if any frontend)
+node_modules/
+npm-debug.log
+
+seed_burger_menu.py
+seed_smash_burger_menu.py
+test_live_api_tokens.py
+test_ssl.py
+seed_demo_orders.py
+seed_smash_burger_menu.py
+PROJECT_CONTEXT.txt
+/graphify-out
+graph.json
+graph.html
+.graphify_root
+/docs
+.codex

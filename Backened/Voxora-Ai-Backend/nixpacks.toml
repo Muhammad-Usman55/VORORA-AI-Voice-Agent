@@ -1,0 +1,6 @@
+[phases.setup]
+# Install ffmpeg system dependency for audio processing.
+aptPkgs = ["ffmpeg"]
+
+[start]
+cmd = "daphne -b 0.0.0.0 -p $PORT kfc_api.asgi:application"
